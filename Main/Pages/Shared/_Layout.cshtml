@@ -19,26 +19,26 @@
             <h1>ASP.NET Core performance lab</h1>
             <nav class="menu" aria-label="Lab scenarios">
                 <a asp-page="/Index">Home</a>
-                @if (local)
-                {
+              @*   @if (local)
+                { *@
                     @* The Form Tag Helper writes the POST URL and a hidden antiforgery token. Razor Pages checks the token before running the handler. *@
                     <form method="post" asp-page="/ManagedMemory"><button type="submit">Managed memory</button></form>
                     <form method="post" asp-page="/NativeMemory"><button type="submit">Native memory</button></form>
                     <form method="post" asp-page="/HighCpu"><button type="submit">CPU +10 points</button></form>
                     <form method="post" asp-page="/Exception"><button type="submit">Exception</button></form>
-                }
+                @* }
                 @if (reports)
-                {
+                { *@
                     <a asp-page="/AppReport" asp-route-mode="Slow">App slow</a>
                     <a asp-page="/SqlReport" asp-route-mode="Slow">SQL slow</a>
                     <a asp-page="/HttpReport" asp-route-mode="Slow">HTTP slow</a>
-                }
+               @*  }
                 @if (local)
-                {
+                { *@
                     <a asp-page="/Crash" asp-route-kind="">Crash</a>
                     <a asp-page="/Status">Workload status</a>
                     <form method="post" asp-page="/Stop"><button type="submit">Stop workloads</button></form>
-                }
+               @*  } *@
                 <a asp-page="/Health">Health</a>
             </nav>
         </div>
