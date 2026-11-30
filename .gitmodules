@@ -1,0 +1,3 @@
+[submodule "WebApi"]
+	path = WebApi
+	url = https://github.com/vcskiran85/AspNetCoreWebAPI.git
